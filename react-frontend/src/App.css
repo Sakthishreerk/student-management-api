@@ -1,83 +1,352 @@
+
+/* ==============================
+   COMMON STYLES
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background: #f2f4f8;
     margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #eef4fb;
+    color: #263445;
 }
 
-.container {
-    width: 90%;
-    margin: 30px auto;
-}
-
-h1 {
-    text-align: center;
-    color: #243b55;
-}
-
-section {
-    background: white;
-    padding: 20px;
-    margin: 25px 0;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px #ddd;
-}
-
-h2 {
-    color: #2563eb;
-}
-
-form {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin-bottom: 20px;
-}
-
+button,
 input {
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    flex: 1;
-    min-width: 150px;
+    font-family: inherit;
 }
 
 button {
-    padding: 10px 15px;
-    background: #2563eb;
+    cursor: pointer;
+}
+
+/* ==============================
+   LOGIN AND REGISTER
+============================== */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #eef4fb;
+}
+
+.auth-form {
+    width: 100%;
+    max-width: 400px;
+    padding: 32px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(35, 75, 125, 0.10);
+}
+
+.auth-form h2 {
+    text-align: center;
+    color: #174a83;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 16px;
+    border: 1px solid #d2dfed;
+    border-radius: 7px;
+    font-size: 14px;
+    background: #f8fbff;
+    outline: none;
+    transition: 0.2s;
+}
+
+.auth-form input:focus {
+    border-color: #3984d6;
+    box-shadow: 0 0 0 3px rgba(57, 132, 214, 0.12);
+}
+
+.auth-form button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #2469ad;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.auth-form button:hover {
+    background: #174a83;
+}
+
+.auth-form p {
+    text-align: center;
+    margin-top: 18px;
+    color: #66788c;
+    font-size: 14px;
+}
+
+.auth-form a {
+    color: #2469ad;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-form a:hover {
+    color: #174a83;
+    text-decoration: underline;
+}
+
+/* ==============================
+   DASHBOARD CONTAINER
+============================== */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* ==============================
+   DASHBOARD HEADER
+============================== */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 24px 28px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 14px rgba(35, 75, 125, 0.08);
+    border-left: 5px solid #2469ad;
+}
+
+.dashboard-header h1 {
+    margin: 0;
+    color: #174a83;
+    font-size: 26px;
+}
+
+.dashboard-header p {
+    margin-bottom: 0;
+    color: #718096;
+}
+
+.dashboard-header button {
+    background: #2469ad;
     color: white;
     border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    margin: 3px;
+    padding: 11px 23px;
+    border-radius: 7px;
+    font-weight: 600;
+    transition: 0.2s;
 }
 
-button:hover {
-    background: #1d4ed8;
+.dashboard-header button:hover {
+    background: #174a83;
 }
 
-table {
+/* ==============================
+   MANAGEMENT SECTIONS
+============================== */
+
+.management-section {
+    display: block;
+    width: 100%;
+    background: #ffffff;
+    padding: 26px;
+    margin-bottom: 28px;
+    border-radius: 12px;
+    box-shadow: 0 3px 14px rgba(35, 75, 125, 0.07);
+}
+
+.section-title {
+    display: block;
+    width: 100%;
+    color: #174a83;
+    font-size: 21px;
+    margin: 0 0 22px;
+    padding-bottom: 13px;
+    border-bottom: 2px solid #e0ebf7;
+}
+
+/* ==============================
+   CRUD FORMS
+============================== */
+
+.crud-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.crud-form input {
+    flex: 1 1 200px;
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid #d2dfed;
+    border-radius: 7px;
+    font-size: 14px;
+    background: #f8fbff;
+    outline: none;
+    transition: 0.2s;
+}
+
+.crud-form input:focus {
+    border-color: #3984d6;
+    box-shadow: 0 0 0 3px rgba(57, 132, 214, 0.12);
+}
+
+.crud-form button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+/* Add / Update button */
+
+.submit-btn {
+    background: #2469ad;
+    color: white;
+}
+
+.submit-btn:hover {
+    background: #174a83;
+}
+
+/* Cancel button */
+
+.cancel-btn {
+    background: #e8f0fa;
+    color: #24588d;
+}
+
+.cancel-btn:hover {
+    background: #d5e5f7;
+}
+
+/* ==============================
+   TABLES
+============================== */
+
+.data-table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
+    font-size: 14px;
 }
 
-th, td {
-    padding: 12px;
-    border: 1px solid #ddd;
+.data-table th {
+    background: #e5effa;
+    color: #174a83;
     text-align: left;
+    padding: 15px;
+    font-weight: 600;
 }
 
-th {
-    background: #243b55;
-    color: white;
+.data-table td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #e8eef5;
 }
 
-@media (max-width: 600px) {
+.data-table tbody tr:nth-child(even) {
+    background: #f8fbff;
+}
+
+.data-table tbody tr:hover {
+    background: #edf5fd;
+}
+
+/* ==============================
+   EDIT AND DELETE BUTTONS
+============================== */
+
+.edit-btn,
+.delete-btn {
+    padding: 8px 14px;
+    margin-right: 7px;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+/* Edit */
+
+.edit-btn {
+    background: #e1efff;
+    color: #2469ad;
+}
+
+.edit-btn:hover {
+    background: #c9e1fc;
+}
+
+/* Delete */
+
+.delete-btn {
+    background: #fdeaea;
+    color: #c44747;
+}
+
+.delete-btn:hover {
+    background: #f8d5d5;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 650px) {
+
     .container {
-        width: 95%;
+        padding: 15px 10px;
     }
 
-    table {
-        font-size: 12px;
+    .dashboard-header {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 20px;
+    }
+
+    .management-section {
+        padding: 17px;
+        overflow-x: auto;
+    }
+
+    .crud-form {
+        flex-direction: column;
+    }
+
+    .crud-form input,
+    .crud-form button {
+        width: 100%;
+    }
+
+    .data-table {
+        min-width: 500px;
+    }
+
+    .auth-form {
+        padding: 24px;
     }
 }

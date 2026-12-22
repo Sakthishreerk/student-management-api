@@ -1,15 +1,13 @@
 # Student Management System
 
 ## About
-
-The Student Management System is a Full Stack Web Application developed to manage Students, Teachers, Courses, and Departments.
-The frontend is developed using React.js, and Axios is used to communicate with the backend. The backend is built using Node.js and Express.js, with MongoDB Atlas as the database.
+The Student Management System is a Full Stack Web Application developed to manage Students, Teachers, Courses, and Departments. The frontend is built using React.js, with Axios for communication between the frontend and backend. The backend is developed using Node.js and Express.js, with MongoDB Atlas as the database.
 
 ## Technologies Used
 
 ### Frontend
 - React.js
-- Axios API
+- Axios
 - CSS
 
 ### Backend
@@ -29,5 +27,8 @@ The frontend is developed using React.js, and Axios is used to communicate with 
 - Add, view, update, and delete Teachers.
 - Add, view, update, and delete Courses.
 - Add, view, update, and delete Departments.
-- Axios API integration for frontend and backend communication.
-- Store and manage data using MongoDB Atlas.
+- JWT-based user authentication.
+- Password hashing using bcrypt.
+- Protected API routes for secure access.
+- Axios integration for frontend and backend communication.
+- Store and manage application data using MongoDB Atlas.

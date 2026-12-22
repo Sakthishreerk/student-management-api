@@ -1,5 +1,5 @@
 
-const Student = require('../models/Student');
+const Student = require('../models/student');
 
 // Create Student
 exports.createStudent = async (req, res) => {

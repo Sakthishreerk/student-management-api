@@ -1,5 +1,5 @@
 
-const Course = require('../models/Course');
+const Course = require('../models/course');
 
 exports.createCourse = async (req, res) => {
     try {

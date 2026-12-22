@@ -1,5 +1,5 @@
 
-const Teacher = require('../models/Teacher');
+const Teacher = require('../models/teacher');
 
 // Create Teacher
 exports.createTeacher = async (req, res) => {

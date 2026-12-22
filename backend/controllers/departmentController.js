@@ -1,4 +1,4 @@
-const Department=require('../models/Department');
+const Department=require('../models/department');
 
 exports.createDepartment=async(req,res)=>{
     try{

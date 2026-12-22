@@ -16,8 +16,8 @@ app.use(express.json());
 
 const allowedOrigins = [
     'http://localhost:5173',
-    process.env.FRONTEND_URL
-].filter(Boolean);
+    'https://student-management-api-fjat.netlify.app'
+];
 
 app.use(cors({
     origin: allowedOrigins
